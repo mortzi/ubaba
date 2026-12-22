@@ -19,7 +19,7 @@
     <PackageReference Include="Microsoft.CodeAnalysis" Version="3.4.0" />
     <PackageReference Include="System.CodeDom" Version="4.7.0" />
     <PackageReference Include="NSwag.CodeGeneration.CSharp" Version="13.2.2" />
-    <PackageReference Include="YamlDotNet" Version="8.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
